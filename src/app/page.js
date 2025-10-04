@@ -45,8 +45,8 @@ export default function HomePage() {
                 </span>
               </h1>
               <p className="text-lg text-gray-400 max-w-xl mx-auto md:mx-0">
-                Experience high-quality products and intuitive shopping. Discover what's
-                new, what's trending, and what's next.
+                Experience high-quality products and intuitive shopping. Discover
+                what&apos;s new, what&apos;s trending, and what&apos;s next.
               </p>
               <button className="inline-flex items-center space-x-2 px-8 py-4 text-lg bg-indigo-600 text-white font-semibold rounded-xl shadow-2xl shadow-indigo-500/50 hover:bg-indigo-700 transition transform hover:-translate-y-0.5">
                 <span>Explore Collections</span>
@@ -60,8 +60,8 @@ export default function HomePage() {
                 <Image
                   src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&h=500&fit=crop" // Place your image in /public
                   alt="Modern Shopping Devices"
-                  width={200}
-                  height={200}
+                  width={400}
+                  height={300}
                   layout="responsive"
                   priority="true"
                   className="rounded-2xl object-cover"
